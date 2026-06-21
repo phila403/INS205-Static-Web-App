@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Phila Ali - INS205 Static Web Application Assessment</title>
+
+    <style>
+        /* -------------------------------------------------------
+           1. GLOBAL STYLES & RESET
+           Ensures consistent cross-browser rendering and layout.
+           ------------------------------------------------------- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+            background-color: #f4f7fa;
+            color: #333333;
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        /* -------------------------------------------------------
+           2. LAYOUT WRAPPER (CONTAINER)
+           Centers the webpage content and mirrors the professional
+           structure seen in the assessment design blueprint.
+           ------------------------------------------------------- */
+        .page-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* -------------------------------------------------------
+           3. MAIN PAGE HEADING (HEADER)
+           Task 1: Centered, visually distinct from body text,
+           using the official deep navy corporate color palette.
+           ------------------------------------------------------- */
+        .main-heading {
+            text-align: center;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 30px 20px;
+            border-radius: 8px;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 51, 102, 0.15);
+            letter-spacing: 0.5px;
+        }
+
+        /* -------------------------------------------------------
+           4. SEMANTIC SECTIONS
+           Task 2: Card-based layouts with subtle depth drop-shadows
+           for an ultra-clean, modern UI/UX presentation.
+           ------------------------------------------------------- */
+        section {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            border-left: 5px solid #003366; /* Elegant left border accent */
+        }
+
+        section h2 {
+            color: #003366;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            border-bottom: 2px solid #f4f7fa;
+            padding-bottom: 8px;
+        }
+
+        section p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        /* -------------------------------------------------------
+           5. DATA LISTS / PROFILE DETAILS
+           Formats personal details neatly without standard bullet points.
+           ------------------------------------------------------- */
+        .profile-list {
+            list-style: none;
+            margin-bottom: 20px;
+            background-color: #fdfdfd;
+            border: 1px solid #eef2f5;
+            border-radius: 6px;
+            padding: 15px 20px;
+        }
+
+        .profile-list li {
+            padding: 6px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 1.05rem;
+        }
+
+        .profile-list li:last-child {
+            border-bottom: none;
+        }
+
+        .profile-list strong {
+            color: #003366;
+            display: inline-block;
+            width: 180px;
+        }
+
+        /* -------------------------------------------------------
+           6. INTERACTIVE CONTACT COMPONENTS
+           Task 2: Styled anchor element acting as an action button.
+           The initial background color serves as an adaptive fallback.
+           ------------------------------------------------------- */
+        .contact-action-box {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        #send-btn {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 14px 35px;
+            border-radius: 6px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        #send-btn:hover {
+            opacity: 0.95;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        #send-btn:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-container">
+
+    <header>
+        <h1 class="main-heading">INS205 Static Web Application Assessment</h1>
+    </header>
+
+    <main>
+        <section id="biography">
+            <h2>About Me</h2>
+            <ul class="profile-list">
+                <li><strong>Full Name:</strong> Phila Ali</li>
+                <li><strong>Department:</strong> Computer Science</li>
+                <li><strong>Registration Number:</strong> UJ/2025/CP/0360</li>
+                <li><strong>Level:</strong> 200 Level</li>
+            </ul>
+            <p>
+                My name is Phila Ali and I am an undergraduate student at the University of Jos. 
+                I am deeply passionate about technology, systems engineering, and modern web frameworks. 
+                I strongly believe that code and targeted software engineering can design impactful, 
+                scalable solutions to resolve complex, real-world logistical problems within society.
+            </p>
+        </section>
+
+        <section id="documentation">
+            <h2>About This Page</h2>
+            <p>
+                This static webpage was custom-designed and engineered to fulfill the requirements of the 
+                <strong>INS205 (Introduction to Web Application Development)</strong> continuous assessment. 
+                The core instructional objective is to demonstrate absolute structural competency in clean, semantic 
+                HTML5 architectures and native, localized CSS scoping without dependence on third-party design frameworks.
+            </p>
+            <p>
+                The document houses localized styling configurations, semantic segmentations, structural contextual layout models, 
+                and handles integrated programmatic script tasks designed to dynamically shift runtime interface coloring states 
+                derived entirely from computational processing of unique student credentials.
+            </p>
+        </section>
+
+        <section id="aspirations">
+            <h2>My Interests and Goals</h2>
+            <p>
+                My technical interests include exploring low-level systems architectures, diving deep into functional 
+                programming concepts, and advancing my diagnostic problem-solving capabilities. My long-term career objective 
+                is to scale into a highly proficient, versatile technology professional who designs critical consumer software 
+                and fosters innovation through cross-collaborative execution.
+            </p>
+            <p>
+                Beyond standard technical metrics, I prioritize high teamwork dynamics, ongoing open-source contribution, 
+                and actively engineering projects that enhance communication channels across decentralized development environments.
+            </p>
+        </section>
+
+        <section id="contact-portal">
+            <h2>Contact Me</h2>
+            <p>
+                For official scholarly communication, inquiries, or academic reviews regarding this project execution, 
+                please initialize a communication tunnel by interacting with the mail gateway below.
+            </p>
+            <div class="contact-action-box">
+                <a href="mailto:2025CP0360@unijos.edu.ng?subject=INS205%20Static%20Web%20Application%20Inquiry" id="send-btn">Send Email</a>
+            </div>
+        </section>
+    </main>
+
+</div>
+
+<script>
+    /* -------------------------------------------------------
+       Matric-number → button colour
+       Replace the matric value below with your own number.
+       ------------------------------------------------------- */
+    const matric = "UJ/2025/CP/0360";
+
+    /* CHANGE NOTHING BEYOND THIS POINT - CHANGE NOTHING BEYOND THIS POINT */
+
+    function hashString(str) {
+        let hash = 0;
+        for (let i = 0; i < str.length; i++) {
+            hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+        }
+        return hash;
+    }
+
+    // Normalise input
+    const normalised = matric.trim().toUpperCase();
+
+    // Map the hash to a hue value between 0 and 359 degrees
+    const hue = hashString(normalised) % 360;
+
+    // Build an HSL colour: fixed saturation & lightness, varying hue
+    const buttonColour = `hsl(${hue}, 65%, 45%)`;
+
+    // Apply the colour to the Send Email button
+    document.getElementById("send-btn").style.background = buttonColour;
+</script>
+
+</body>
+</html>
